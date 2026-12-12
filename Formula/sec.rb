@@ -5,7 +5,7 @@
 class Sec < Formula
   desc "Minimal SOPS + age secrets CLI with macOS Keychain integration"
   homepage "https://github.com/ramory-l/sec"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on "age"
@@ -13,16 +13,16 @@ class Sec < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ramory-l/sec/releases/download/v0.1.0/sec_0.1.0_darwin_amd64.tar.gz"
-      sha256 "544b9c1653b0f68606610995cc5b67b67769f3b6d51bd2f4187207ccdf5f813c"
+      url "https://github.com/ramory-l/sec/releases/download/v0.2.0/sec_0.2.0_darwin_amd64.tar.gz"
+      sha256 "3842898fe79c2f70510458d4484aa0d98f5d7c221790c709c73a0572a2b25a0d"
 
       define_method(:install) do
         bin.install "sec"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ramory-l/sec/releases/download/v0.1.0/sec_0.1.0_darwin_arm64.tar.gz"
-      sha256 "1d4761b38c4972d1705674fd0df140a8aff2c20e881399bf3002f100d1eb0e32"
+      url "https://github.com/ramory-l/sec/releases/download/v0.2.0/sec_0.2.0_darwin_arm64.tar.gz"
+      sha256 "b58523c9444dfdd00b96162d73f6a5399954d0f0f1c62ab4a0e439fa2e6fd86d"
 
       define_method(:install) do
         bin.install "sec"
@@ -32,15 +32,15 @@ class Sec < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ramory-l/sec/releases/download/v0.1.0/sec_0.1.0_linux_amd64.tar.gz"
-      sha256 "81d6e631e1c42acc3242bce903bad54a5d50ccfb0a20004fa877d62e43dc3329"
+      url "https://github.com/ramory-l/sec/releases/download/v0.2.0/sec_0.2.0_linux_amd64.tar.gz"
+      sha256 "54a9ea92d347a3bab22274c5e008e6fcb648e10f9fb40e55909e17c42ae0bae6"
       define_method(:install) do
         bin.install "sec"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ramory-l/sec/releases/download/v0.1.0/sec_0.1.0_linux_arm64.tar.gz"
-      sha256 "bd6b803f43759ffe43cbbb6cefb2c0a36005d2f634e81a9b0290063ce135ce60"
+      url "https://github.com/ramory-l/sec/releases/download/v0.2.0/sec_0.2.0_linux_arm64.tar.gz"
+      sha256 "43e87be00253fb3dc4757ebcf327baf9ced7c8861b04a24c25f8822995385d6a"
       define_method(:install) do
         bin.install "sec"
       end
