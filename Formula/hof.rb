@@ -11,7 +11,7 @@ class Hof < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_darwin_amd64.tar.gz"
-      sha256 "242c4cbb273f6e7c5faa3dc928dd29bf69d81ce2732b90a5a96f5161c1a7a48d"
+      sha256 "8fd039265f9b3ccc36127638ffed4d0fa6627d952e92f22a1e682dc17860ef1d"
 
       define_method(:install) do
         bin.install "hof"
@@ -19,7 +19,7 @@ class Hof < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_darwin_arm64.tar.gz"
-      sha256 "2eaa8b6c904f45889a51b201dfdb7d0ed6ada7311ed9d47274842a8ea249d572"
+      sha256 "12184039895833552bb88f90c40ecc973b2bb989f7b1e97dab25366d46f36dac"
 
       define_method(:install) do
         bin.install "hof"
@@ -30,14 +30,14 @@ class Hof < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_linux_amd64.tar.gz"
-      sha256 "e0592e1f1434cff8befe4fca17c89ae96dcfadf0c685f48fdf1bcada4d23b68d"
+      sha256 "2415da810c7802f95a1567fffe23c608c770b8931de177f71b4bae9d1b97929f"
       define_method(:install) do
         bin.install "hof"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_linux_arm64.tar.gz"
-      sha256 "155765dce8a5ffe55fb4e19cf7c1af20dd9058cb89693b6cffc438c4fcc6222f"
+      sha256 "b1a9c83a0ebbfe3c14b1ff2bc6c66753b0750f9002a4b0649c3889e7c1f1d05a"
       define_method(:install) do
         bin.install "hof"
       end
