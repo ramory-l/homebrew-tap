@@ -5,21 +5,21 @@
 class Hof < Formula
   desc "Universal session handoff CLI with on-demand project skill mounting"
   homepage "https://github.com/ramory-l/hof"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ramory-l/hof/releases/download/v0.2.0/hof_0.2.0_darwin_amd64.tar.gz"
-      sha256 "c052b7d89e4340526fb80dc88157c9c9047e7bc209b17df9c2a3c6393a82f7b3"
+      url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_darwin_amd64.tar.gz"
+      sha256 "242c4cbb273f6e7c5faa3dc928dd29bf69d81ce2732b90a5a96f5161c1a7a48d"
 
       define_method(:install) do
         bin.install "hof"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ramory-l/hof/releases/download/v0.2.0/hof_0.2.0_darwin_arm64.tar.gz"
-      sha256 "a0ebf2caa27664acc275b203497991fdca969e0351dff19f8e375ab3e5cf120e"
+      url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_darwin_arm64.tar.gz"
+      sha256 "2eaa8b6c904f45889a51b201dfdb7d0ed6ada7311ed9d47274842a8ea249d572"
 
       define_method(:install) do
         bin.install "hof"
@@ -29,15 +29,15 @@ class Hof < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ramory-l/hof/releases/download/v0.2.0/hof_0.2.0_linux_amd64.tar.gz"
-      sha256 "85a827b7d6b4f1b58b4efa5d6eddef51337dadbd7131976225040056c7a7918d"
+      url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_linux_amd64.tar.gz"
+      sha256 "e0592e1f1434cff8befe4fca17c89ae96dcfadf0c685f48fdf1bcada4d23b68d"
       define_method(:install) do
         bin.install "hof"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ramory-l/hof/releases/download/v0.2.0/hof_0.2.0_linux_arm64.tar.gz"
-      sha256 "79fba3079cb443f24c34b72292dde649810bc378e5e183c57467e00c74dea013"
+      url "https://github.com/ramory-l/hof/releases/download/v0.3.0/hof_0.3.0_linux_arm64.tar.gz"
+      sha256 "155765dce8a5ffe55fb4e19cf7c1af20dd9058cb89693b6cffc438c4fcc6222f"
       define_method(:install) do
         bin.install "hof"
       end
